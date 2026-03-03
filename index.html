@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Movie Recommender</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Movie Recommendation System</h1>
+    <p class="subtitle">Get movie suggestions based on your preferences.</p>
+    <div class="filters-card">
+      <h2>Your Preferences</h2>
+      <div class="field">
+        <label for="genre">Preferred Genre</label>
+        <select id="genre">
+          <option value="any">Any</option>
+          <option value="Action">Action</option>
+          <option value="Drama">Drama</option>
+          <option value="Comedy">Comedy</option>
+          <option value="Sci-Fi">Sci-Fi</option>
+          <option value="Romance">Romance</option>
+          <option value="Horror">Horror</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="minRating">Minimum Rating (0-10)</label>
+        <input
+          type="number"
+          id="minRating"
+          min="0"
+          max="10"
+          step="0.1"
+          value="7"
+        />
+      </div>
+      <div class="field">
+        <label for="keyword">Keyword (optional)</label>
+        <input
+          type="text"
+          id="keyword"
+          placeholder="e.g. space, love, school"
+        />
+      </div>
+      <button id="recommendBtn">Get Recommendations</button>
+    </div>
+    <div class="results-card">
+      <h2>Recommended Movies</h2>
+      <div id="results" class="results"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
